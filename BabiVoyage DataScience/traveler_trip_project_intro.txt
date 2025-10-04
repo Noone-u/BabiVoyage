@@ -1,0 +1,18 @@
+Project Title: Traveler Trip Data Analysis & Visualization
+
+Dataset Source: Kaggle - Traveler Trip Data
+
+Project Introduction:
+This project aims to analyze traveler trip data collected from various destinations and trip purposes. Using Python and libraries such as Pandas, Matplotlib, Seaborn, and Plotly, we will explore the dataset to uncover meaningful insights and visualize trends.
+
+Objectives:
+
+Identify the most popular travel destinations (top countries visited)
+
+Calculate the average duration of trips
+
+Determine the busiest travel months
+
+Analyze the distribution of trip purposes
+
+Visualize key metrics and trends with clear, informative charts
